@@ -42,4 +42,3 @@ print(now.strftime("%I:%M %p"))
 dt = datetime.datetime(2026, 12, 30, 12, 53, 0)
 print(dt.strftime("%Y-%m-%d (%a) - %I:%M %p"))
 
-
